@@ -317,9 +317,10 @@ I enjoy working with data, developing Machine Learning solutions, understanding 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nitalbaldaniya18-glitch/nitalbaldaniya18-glitch/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/nitalbaldaniya18-glitch/nitalbaldaniya18-glitch/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
 
 </div>
+
 
 ---
 
