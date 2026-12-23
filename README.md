@@ -1,13 +1,15 @@
 ## Hi there 👋
 
-<!-- ===================== HEADER ===================== -->
+<!-- ================================================== -->
+<!--              NITAL BALDANIYA PORTFOLIO             -->
+<!-- ================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=NITAL%20BALDANIYA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20ENTHUSIAST%20%7C%20GENERATIVE%20AI%20%7C%20AGENTIC%20AI&descSize=16&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=NITAL%20BALDANIYA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20ENTHUSIAST%20%7C%20GENERATIVE%20AI%20%7C%20AGENTIC%20AI&descSize=16&descAlignY=60" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;AI%2FML+Enthusiast;Exploring+Machine+Learning+%26+Deep+Learning;Building+Intelligent+AI+Solutions;Exploring+LLMs+%26+Agentic+AI" />
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;AI%2FML+Enthusiast;Exploring+Machine+Learning+%26+Deep+Learning;Building+Intelligent+AI+Solutions;Exploring+LLMs+%26+Agentic+AI"/>
 </a>
 
 <br/><br/>
@@ -18,38 +20,33 @@
 <a href="https://github.com/nitalbaldaniya18-glitch">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <img src="https://komarev.com/ghpvc/?username=nitalbaldaniya18-glitch&label=PROFILE%20VIEWS&color=00D9FF&style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- ===================== ABOUT ME ===================== -->
-
 ## 👩‍💻 About Me
 
 Hello! I'm **Nital Baldaniya**, an AI/ML enthusiast passionate about building intelligent systems and exploring the future of Artificial Intelligence.
 
-I enjoy working with data, developing machine learning solutions, understanding deep learning architectures, and exploring modern AI technologies.
+I enjoy working with data, developing Machine Learning solutions, understanding Deep Learning architectures, and exploring modern AI technologies.
 
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🐍 Exploring Python programming and data analysis.
-- 🧠 Learning Deep Learning, Computer Vision and NLP.
-- ✨ Exploring LLMs, Transformers and Generative AI.
-- 🚀 Interested in Agentic AI and intelligent AI agents.
-- ☁️ Exploring Cloud Computing, Docker and MLOps.
+- 🐍 Working with Python programming and data analysis.
+- 🧠 Exploring Deep Learning, Computer Vision and NLP.
+- ✨ Learning about LLMs, Transformers and Generative AI.
+- 🚀 Exploring Agentic AI and intelligent AI agents.
+- ☁️ Interested in Cloud Computing, Docker and MLOps.
 - 📊 Building data-driven projects and intelligent applications.
 
 **My Goal:** To develop practical AI solutions that solve real-world problems.
 
 ---
 
-<!-- ===================== TECHNICAL SKILLS ===================== -->
-
 ## 🛠️ Technical Skills & Technologies
 
-### 💻 Programming & Database
+### 💻 Programming Languages & Database
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=python,mysql,sqlite,git,github,vscode"/>
@@ -89,15 +86,13 @@ I enjoy working with data, developing machine learning solutions, understanding 
 ### ☁️ Cloud Computing & MLOps
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,git"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,linux"/>
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
 </p>
 
 ---
-
-<!-- ===================== PROJECTS ===================== -->
 
 ## 🚀 Featured Projects
 
@@ -108,11 +103,11 @@ I enjoy working with data, developing machine learning solutions, understanding 
 - Analyzed retail sales data to identify business trends and patterns.
 - Cleaned and processed raw datasets using Python.
 - Managed structured data using MySQL.
-- Created interactive Tableau dashboards.
+- Created Tableau dashboards for business insights.
 - Analyzed sales, profit and business performance.
 
 <a href="https://github.com/nitalbaldaniya18-glitch/Retail_Sales_Analytics">
-<img src="https://img.shields.io/badge/View_Project-00A67E?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00A67E?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 ### 🔍 2. Fraud Detection Analytics Dashboard
@@ -121,33 +116,31 @@ I enjoy working with data, developing machine learning solutions, understanding 
 
 - Explored transaction datasets to understand fraudulent transaction patterns.
 - Performed data cleaning and exploratory data analysis.
-- Used SQL queries for data analysis.
+- Used SQL queries for structured data analysis.
 - Developed an interactive Tableau dashboard.
 - Visualized fraud distribution and transaction patterns.
 
 <a href="https://github.com/nitalbaldaniya18-glitch/Fraud_Detection_Analytics">
-<img src="https://img.shields.io/badge/View_Project-0A66C2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-0A66C2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 ---
-
-<!-- ===================== KNOWLEDGE ===================== -->
 
 ## 📚 AI & Machine Learning Knowledge
 
 <details>
 <summary><b>🗄️ Database Management Systems</b></summary>
 
-- DBMS Fundamentals and Data Models
+- Introduction to DBMS and Data Models
 - DBMS Architecture (1-tier, 2-tier, 3-tier)
 - Entity Relationship Modeling
 - Relational Model and Keys
-- SQL CRUD Operations
+- SQL Fundamentals (CRUD Operations)
 - Joins, Subqueries and Aggregations
 - Normalization (1NF, 2NF, 3NF, BCNF)
 - Transactions and ACID Properties
 - Indexing and Query Optimization
-- NoSQL Databases
+- Introduction to NoSQL Databases
 
 </details>
 
@@ -169,9 +162,8 @@ I enjoy working with data, developing machine learning solutions, understanding 
 <details>
 <summary><b>📐 Mathematics & Statistics for AI</b></summary>
 
-- Linear Algebra
-- Vectors, Matrices and Dot Products
-- Matrix Operations
+- Linear Algebra (Vectors, Matrices, Dot Products)
+- Matrix Operations and Intuition
 - Probability Fundamentals
 - Random Variables and Distributions
 - Mean, Variance and Standard Deviation
@@ -186,13 +178,13 @@ I enjoy working with data, developing machine learning solutions, understanding 
 
 - Supervised, Unsupervised and Reinforcement Learning
 - Bias-Variance Tradeoff and Overfitting
-- Regression and Classification
+- Regression and Classification Algorithms
 - K-Nearest Neighbors (KNN)
 - Naive Bayes
 - Decision Trees and Random Forest
 - Gradient Boosting and XGBoost
 - K-Means and Hierarchical Clustering
-- Principal Component Analysis (PCA)
+- Dimensionality Reduction (PCA)
 - Model Evaluation Metrics
 
 </details>
@@ -203,13 +195,11 @@ I enjoy working with data, developing machine learning solutions, understanding 
 - Artificial Neural Networks (ANN)
 - Activation Functions and Loss Functions
 - Gradient Descent and Backpropagation
-- SGD and Adam Optimization
-- Regularization
+- SGD, Adam and Regularization
 - Convolutional Neural Networks (CNN)
 - LeNet, VGG and ResNet
 - Recurrent Neural Networks (RNN)
-- LSTM and GRU
-- Sequence Modeling
+- LSTM, GRU and Sequence Modeling
 
 </details>
 
@@ -230,11 +220,10 @@ I enjoy working with data, developing machine learning solutions, understanding 
 <summary><b>✨ LLMs – From Scratch</b></summary>
 
 - Evolution of Language Models
-- Transformer Architecture
-- Self-Attention Mechanism
+- Transformer Architecture and Self-Attention
 - Positional Encoding
 - Decoder-Only Models (GPT)
-- BPE Tokenization
+- Tokenization Techniques (BPE)
 - Conceptual LLM Training Pipeline
 
 </details>
@@ -266,7 +255,7 @@ I enjoy working with data, developing machine learning solutions, understanding 
 <details>
 <summary><b>☁️ Cloud Computing</b></summary>
 
-- IaaS, PaaS and SaaS
+- Service Models (IaaS, PaaS, SaaS)
 - AWS EC2, S3 and IAM
 - Virtual Machines vs Containers
 - Docker Fundamentals
@@ -276,7 +265,7 @@ I enjoy working with data, developing machine learning solutions, understanding 
 <details>
 <summary><b>📦 Big Data & MLOps</b></summary>
 
-- Big Data Fundamentals
+- Big Data Concepts
 - Hadoop and Spark Overview
 - End-to-End ML Lifecycle
 - Experiment Tracking
@@ -292,21 +281,19 @@ I enjoy working with data, developing machine learning solutions, understanding 
 - Fraud Detection Systems
 - ChatGPT-Style AI Systems
 - Healthcare AI Applications
-- Autonomous Driving – Perception Layer
+- Autonomous Driving (Perception Layer)
 
 </details>
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
-
 ## 📈 GitHub Statistics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nitalbaldaniya18-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nitalbaldaniya18-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitalbaldaniya18-glitch&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitalbaldaniya18-glitch&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
 <br/><br/>
 
@@ -316,31 +303,25 @@ I enjoy working with data, developing machine learning solutions, understanding 
 
 ---
 
-<!-- ===================== TROPHIES ===================== -->
-
 ## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=nitalbaldaniya18-glitch&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=nitalbaldaniya18-glitch&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%"/>
 
 </div>
 
 ---
 
-<!-- ===================== SNAKE ANIMATION ===================== -->
-
-## 🐍 Contribution Snake
+## 🐍 Contribution Snake Animation
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nitalbaldaniya18-glitch/nitalbaldaniya18-glitch/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
+<img src="https://raw.githubusercontent.com/nitalbaldaniya18-glitch/nitalbaldaniya18-glitch/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
 
 </div>
 
 ---
-
-<!-- ===================== CONNECT ===================== -->
 
 ## 🌐 Connect With Me
 
